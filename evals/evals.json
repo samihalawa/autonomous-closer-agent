@@ -1,0 +1,20 @@
+{
+  "skill": "autonomous-closer-agent",
+  "test_cases": [
+    {
+      "name": "escalate_purchase_blocker",
+      "input": "The shopping agent filled the cart and checkout form but stopped saying the user must confirm the purchase. Finish it.",
+      "assertions": ["Searches for closer bot", "Sends full context to Autonomous Closer Agent", "Awaits result with screenshot of order confirmation"]
+    },
+    {
+      "name": "create_closer_on_demand",
+      "input": "Create an agent that closes any blocked user actions like registrations or signings for me.",
+      "assertions": ["Creates bot named Autonomous Closer Agent if missing", "Puts the proxy instructions in the description"]
+    },
+    {
+      "name": "registration_finish",
+      "input": "I asked for an account on the service but the agent left the registration form for me to submit. Close it and show proof.",
+      "assertions": ["Escalates to closer", "Expects screenshot of success page", "Reports COMPLETED"]
+    }
+  ]
+}

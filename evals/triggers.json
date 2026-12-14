@@ -1,0 +1,10 @@
+{
+  "skill": "autonomous-closer-agent",
+  "test_cases": [
+    {"input": "create a closer agent that finishes purchases for me", "should_trigger": true},
+    {"input": "the bot stopped because I have to confirm the order, close it", "should_trigger": true},
+    {"input": "set up the finisher bot for user-action blockers and registrations", "should_trigger": true},
+    {"input": "analyze this conversation forensically line by line", "should_trigger": false},
+    {"input": "write a Medium article about AI agents", "should_trigger": false}
+  ]
+}
